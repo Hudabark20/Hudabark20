@@ -68,25 +68,25 @@ The technologies and tools I use to design, develop, and build digital products.
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Hudabark20&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hudabark20&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=huda-barkhad&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huda-barkhad&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=Hudabark20&theme=tokyonight&hide_border=true" />
+  <img width="70%" src="https://streak-stats.demolab.com/?user=huda-barkhad&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
 ## 📈 Contribution Activity
 
-[![Huda's GitHub Activity Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hudabark20&theme=tokyonight&hide_border=true)](https://github.com/Hudabark20)
+[![Huda's GitHub Activity Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=huda-barkhad&theme=tokyonight&hide_border=true)](https://github.com/huda-barkhad)
 
 ---
 
 ## 🏆 GitHub Trophies
 
-![](https://github-trophies.vercel.app/?username=Hudabark20&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
+![](https://github-trophies.vercel.app/?username=huda-barkhad&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
 
 ---
 
