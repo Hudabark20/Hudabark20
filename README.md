@@ -2,6 +2,8 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&width=600&lines=Full-Stack+Software+Developer;Software+Engineering+Graduate;Building+Modern+Web+%26+Mobile+Applications;Turning+Ideas+Into+Digital+Solutions)](https://git.io/typing-svg)
 
+[![Huda Barkhad’s public contribution calendar through December 18, 2026](./contributions.svg)](https://github.com/huda-barkhad?tab=overview#js-contribution-activity-description)
+
 <!-- Replace YOUR_EMAIL and YOUR_LINKEDIN_USERNAME, then remove this comment wrapper.
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/)
