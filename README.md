@@ -9,17 +9,6 @@
 
 ---
 
-## Featured SaaS Projects
-
-| Project | Focus | Browse the code |
-|---|---|---|
-| **[TaskFlow](https://github.com/huda-barkhad/TaskFlow)** | Project & Task Management | [Client code](https://github.com/huda-barkhad/TaskFlow/tree/main/frontend/src) · [Examples](https://github.com/huda-barkhad/TaskFlow/tree/main/frontend/examples) · [Backend](https://github.com/huda-barkhad/TaskFlow/tree/main/backend/app) · [Controllers](https://github.com/huda-barkhad/TaskFlow/tree/main/backend/app/controllers) · [Routes](https://github.com/huda-barkhad/TaskFlow/tree/main/backend/app/routes) |
-| **[FinanceHub](https://github.com/huda-barkhad/FinanceHub)** | Personal & Business Finance | [Client code](https://github.com/huda-barkhad/FinanceHub/tree/main/frontend/src) · [Examples](https://github.com/huda-barkhad/FinanceHub/tree/main/frontend/examples) · [Backend](https://github.com/huda-barkhad/FinanceHub/tree/main/backend/app) · [Controllers](https://github.com/huda-barkhad/FinanceHub/tree/main/backend/app/controllers) · [Routes](https://github.com/huda-barkhad/FinanceHub/tree/main/backend/app/routes) |
-| **[LearnSpace](https://github.com/huda-barkhad/LearnSpace)** | Online Learning Management | [Client code](https://github.com/huda-barkhad/LearnSpace/tree/main/frontend/src) · [Examples](https://github.com/huda-barkhad/LearnSpace/tree/main/frontend/examples) · [Backend](https://github.com/huda-barkhad/LearnSpace/tree/main/backend/app) · [Controllers](https://github.com/huda-barkhad/LearnSpace/tree/main/backend/app/controllers) · [Routes](https://github.com/huda-barkhad/LearnSpace/tree/main/backend/app/routes) |
-| **[ClientNest](https://github.com/huda-barkhad/ClientNest)** | Customer Relationship Management (CRM) | [Client code](https://github.com/huda-barkhad/ClientNest/tree/main/frontend/src) · [Examples](https://github.com/huda-barkhad/ClientNest/tree/main/frontend/examples) · [Backend](https://github.com/huda-barkhad/ClientNest/tree/main/backend/app) · [Controllers](https://github.com/huda-barkhad/ClientNest/tree/main/backend/app/controllers) · [Routes](https://github.com/huda-barkhad/ClientNest/tree/main/backend/app/routes) |
-
----
-
 ## 🧑‍💻 About Me
 
 I'm a **Full-Stack Software Developer** and Software Engineering graduate from **Amoud University**, based in Borama, Somaliland.
